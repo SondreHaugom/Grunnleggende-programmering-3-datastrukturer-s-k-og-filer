@@ -1,6 +1,6 @@
 from collections import Counter
 
-tekst = "Hei hei, HEI! Ha det."
+tekst = "Hei hei, HEI!", "Ha det"
 
 def tell_ord(tekst: str):
     words = tekst
@@ -11,5 +11,4 @@ def tell_ord(tekst: str):
 
 
 tell_ord(tekst)
-
 
